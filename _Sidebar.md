@@ -1,8 +1,7 @@
 [Home](https://github.com/ewsdocker/debian-libreoffice/wiki)  
 [Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki/QuickStart)  
 ____  
-[About Php 5.6](https://github.com/ewsdocker/debian-libreoffice/wiki/Php-5.6)  
-[Eclipse for Php](https://github.com/ewsdocker/debian-libreoffice/wiki/Eclipse)  
+[LibreOffice](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)  
 [Command Line Interface](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags)  
 ____  

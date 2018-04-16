@@ -27,7 +27,7 @@ Assuming that the following volume definition
 
     -v ${HOME}/bin:/userbin  
 
-as shown in the example above, the debian-libreoffice.run script can be started with  
+as shown in the example above, the **debian-libreoffice.run** script can be started with  
 
     ~/bin/debian-libreoffice.run
 

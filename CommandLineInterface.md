@@ -3,9 +3,10 @@ From time-to-time there will be a reason that a command-line interface is requir
 
 <ol>
   <li>If the container is not currently running, start (or restart) the <b>ewsdocker/debian-libreoffice</b> container;</li>  
-  <li>After the GUI interface is presented, return to the docker <i>host</i> console (where the container was started) and enter the following docker <i>exec</i> command (substitute the name assigned to the container in the _docker run_ command for **debian-libreoffice** below:</li>  
+  <li>After the GUI interface is presented, return to the docker <i>host</i> console (where the container was started) and enter the following docker <i>exec</i> command (substitute the name assigned to the container in the <i>docker run</i> command for <b>office</b> below:</li>  
+<br>
 
-    docker exec -it debian-libreoffice /bin/bash  
+    docker exec -it office /bin/bash  
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.</li>  
   <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which may have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).</li>  

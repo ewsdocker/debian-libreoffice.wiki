@@ -1,14 +1,15 @@
-## Eclipse for Php
+## LibreOffice
 
-### Eclipse-Oxygen
-The latest **eclipse-php-oxygen** release is loaded and installed from the [**Eclipse** Repository](http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/) (mirror):
+The latest **LibreOffice** release for Linux is loaded and installed from the [**LibreOffice** Repository](http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/) (mirror):
 
+    OFFICE_VER=6.0.3
     cd /usr/local/share
-    wget -q http://mirror.csclub.uwaterloo.ca/eclipse/technology/epp/downloads/release/oxygen/3a/eclipse-php-oxygen-3a-linux-gtk-x86_64.tar.gz 
-    tar -xvf eclipse-php-oxygen-3a-linux-gtk-x86_64.tar.gz 
-    ln -s /usr/local/share/eclipse/eclipse /usr/local/bin/eclipse  
+    wget -q http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb.tar.gz
+    tar -xvf LibreOffice_${OFFICE_VER}_Linux_x86-64_deb.tar.gz 
+    PATH=$PATH:/opt/libreoffice${OFFICE_VER}/program 
+    ln -s /opt/libreoffice${OFFICE_VER}.2/program/soffice /usr/bin/libreoffice  
 
-The final step above makes the executable available by typing **eclipse** from the container's command line.
+The final step above makes the executable available by typing **libreoffice** from the container's command line.
 
 ____  
-[Php 5.6&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki/Php-5.6)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Command Line Interface](https://github.com/ewsdocker/debian-eclipse-php/wiki/CommandLineInterface)  
+[QuickStart&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Command Line Interface](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)  

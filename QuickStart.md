@@ -37,7 +37,7 @@ The script is a sample and should be modified for personal use.  Refer to the di
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/.config/eclipse:/root \
+               -v ${HOME}/.config/libreoffice:/root \
                -v ${HOME}/docker:/workspace \
                -v ${HOME}/Documents:/documents \
                --name=office \

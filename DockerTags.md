@@ -1,17 +1,17 @@
 ### Docker Tags
 ____
-The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **eclipse** version, and **php** version:  
+The following table shows the relationship between the **Docker Tag** name, **GitHub Branch** name, **LibreOffice** version, and **Debian** version:  
 
 <table>
   <thead>
     <tr>
-      <th colspan=4>Tags</th>
+      <th colspan=4>&nbsp;</th>
     </tr>
     <tr>
-      <th>docker</th>
-      <th>github</th>
-      <th>libre office</th>
-      <th>debian</th>
+      <th>Docker Tag</th>
+      <th>GitHub Branch</th>
+      <th>LibreOffice</th>
+      <th>Debian</th>
     </tr>
   </thead>
   <tbody>

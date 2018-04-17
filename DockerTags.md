@@ -5,57 +5,39 @@ The following table shows the relationship between the **tag** name, **branch** 
 <table>
   <thead>
     <tr>
-      <th colspan=5>Tags</th>
+      <th colspan=4>Tags</th>
     </tr>
     <tr>
       <th>docker</th>
       <th>github</th>
+      <th>libre office</th>
       <th>debian</th>
-      <th>eclipse</th>
-      <th>php</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>latest</td>
       <td>master</td>
+      <td>6.0.3</td>
       <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
     </tr>
     <tr>
-      <td>1.0.3</td>
+      <td>1.0.5</td>
       <td>master</td>
+      <td>6.0.3</td>
       <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
     </tr>
     <tr>
-      <td colspan=5>&nbsp;</td>
+      <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td>1.0.2</td>
+      <td>1.0.4</td>
       <td>master</td>
+      <td>5.4.6</td>
       <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
     </tr>
     <tr>
-      <td>1.0.1</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-3</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.0</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-2</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td colspan=5>&nbsp;</td>
+      <td colspan=4>&nbsp;</td>
     </tr>
   </tbody>
 </table>  
@@ -65,9 +47,9 @@ The following table shows the relationship between the **tag** name, **branch** 
 ----
 ## About Docker Tags  
 
-**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/tags/) page; GitHub source tags can be selected in the **Branch** selection box.  
+**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-libreoffice/tags/) page; GitHub source tags can be selected in the **Branch** selection box.  
 
 The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in a 0 (1.x.0, 2.x.0).  This is intended to be a stable base tag. Otherwise it is a patch to the base tag, and is designed to apply fixes or experimental features.  When the fixes / features are stable, the middle number is increased by 1 and the last number is reset to 0, indicating a stable version and a new base tag.  
 ____  
-[Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-php/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-eclipse-php/wiki)  
+[Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-libreoffice/wiki)  
 

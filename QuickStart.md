@@ -17,7 +17,7 @@ ____
 ### Installing the _Run_ script
 The following command will install the **debian-libreoffice.run** script into the designated **/userbin** folder on the docker host:
 
-    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-libreoffice /usr/local/bin/debian-office-setup
+    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-libreoffice /usr/local/bin/libresetup
 
 After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
 ____  

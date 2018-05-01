@@ -8,54 +8,69 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <th colspan=4>&nbsp;</th>
     </tr>
     <tr>
-      <th>Docker Tag</th>
-      <th>GitHub Branch</th>
+      <th>Label</th>
+      <th>Tag</th>
+      <th>Branch</th>
       <th>LibreOffice</th>
-      <th>Debian</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><b>edge</b></td>
+      <td>1.1.1</td>
       <td>master</td>
       <td>6.0.3</td>
-      <td>9.4</td>
     </tr>
     <tr>
+      <td><b>1.1.1</b></td>
+      <td>1.1.1</td>
+      <td>master</td>
+      <td>6.0.3</td>
+    </tr>
+    <tr>
+      <td><b>1.1.0-stable</b></td>
+      <td>1.1.10-stable</td>
+      <td>master</td>
+      <td>6.0.3</td>
+    </tr>
+    <tr>
+      <td><b>1.1.0</b></td>
+      <td>1.1.0</td>
+      <td>master</td>
+      <td>6.0.3</td>
+    </tr>
+    <tr>
+      <td><b>1.0.6</b></td>
       <td>1.0.6</td>
       <td>master</td>
       <td>6.0.3</td>
-      <td>9.4</td>
     </tr>
     <tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
-    <tr>
-      <td>1.0.5</td>
+      <td><b>1.0.7</b></td>
+      <td>1.0.7</td>
       <td>master</td>
       <td>6.0.3</td>
-      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>1.0.6</b></td>
+      <td>1.0.6</td>
+      <td>master</td>
+      <td>6.0.3</td>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>stable</b></td>
+      <td><b>0.1.0-stable</b></td>
+      <td>0.1.0-stable</td>
       <td>master</td>
       <td>5.4.6</td>
-      <td>9.4</td>
     </tr>
     <tr>
-      <td><b>latest</b></td>
+      <td><b>0.0.7</b></td>
+      <td>0.0.7</td>
       <td>master</td>
       <td>5.4.6</td>
-      <td>9.4</td>
-    </tr>
-    <tr>
-      <td>1.0.4</td>
-      <td>master</td>
-      <td>5.4.6</td>
-      <td>9.4</td>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
@@ -73,4 +88,5 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
 The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in a 0 (1.x.0, 2.x.0).  This is intended to be a stable base tag. Otherwise it is a patch to the base tag, and is designed to apply fixes or experimental features.  When the fixes / features are stable, the middle number is increased by 1 and the last number is reset to 0, indicating a stable version and a new base tag.  
 ____  
 [Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-libreoffice/wiki)  
+
 

@@ -2,14 +2,15 @@
 
 __LibreOffice in a Debian image.__  
 ____  
-## Latest and Stable Versions.  
+
+Latest and Stable Versions.  
+
 <table>
   <thead>
     <tr>
-      <th>Release</th>
       <th>Label</th>
       <th>Version</th>
-      <th>Date</th>
+      <th>LibreOffice</th>
     </tr>
   </thead>
   <tbody>
@@ -18,24 +19,26 @@ ____
     </tr>
     <tr>
       <td><b>Latest</b></td>
-      <td>latest</td>
-      <td>1.0.5</td>
-      <td>2018-04-16</td>
+      <td>1.1.1</td>
+      <td>6.0.3</td>
+    </tr>
+    <tr>
+      <td><b>Edge</b></td>
+      <td>1.1.1</td>
+      <td>6.0.3</td>
     </tr>
     <tr>
       <td><b>Stable</b></td>
-      <td>1.0.4</td>
-      <td>1.0.4</td>
-      <td>2018-04-15</td>
+      <td>1.1.0</td>
+      <td>6.0.3</td>
+    </tr>
+    <tr>
+      <td><b>0.1.0-stable</b></td>
+      <td>0.1.0</td>
+      <td>5.4.6</td>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
-    </tr>
-    <tr>
-      <td><b>1.0.4</b></td>
-      <td>1.0.4</td>
-      <td>1.0.4</td>
-      <td>2018-04-15</td>
     </tr>
   </tbody>
 </table>  

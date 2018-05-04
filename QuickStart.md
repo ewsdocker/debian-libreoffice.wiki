@@ -20,7 +20,7 @@ ____
 
 #### Installing the _Run_ script and LibreOffice Application icons  
 
-The following command will install the **office.run** script into the designated **/userbin** folder on the docker host, and copy the **LibreOffice** application icons into the designated **/root** configuration volume (see **office.run**, below):  
+The following command will install the **office.run** script into the designated **/userbin** folder on the docker host, and copy the **LibreOffice** application hi-color, scalable icons into the designated **/root** configuration volume (see **office.run**, below):  
 
     docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/libreoffice:/root ewsdocker/debian-libreoffice setup  
 
@@ -51,7 +51,16 @@ ____
 
 #### LibreOffice Application Icons  
 
-The **LibreOffice** application icons are copied from the installation to the location designated as the **/root** (configuration) volume, in a folder named _icons_.  
+The **LibreOffice** application icons are copied from the installation to the location designated as the **/root** (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/libreoffice/icons_ folder:
+
+    libreoffice6.0-base.svg
+    libreoffice6.0-calc.svg
+    libreoffice6.0-draw.svg
+    libreoffice6.0-impress.svg
+    libreoffice6.0-main.svg
+    libreoffice6.0-math.svg
+    libreoffice6.0-startcenter.svg
+    libreoffice6.0-writer.svg
 
 ____  
 

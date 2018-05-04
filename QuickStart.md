@@ -1,9 +1,11 @@
-## Quick Start
+### Quick Start
 
 The information on this page has been tailored to get the **ewsdocker/debian-libreoffice** container built as simply as possible.  
 
 ____  
-### Downloading ewsdocker/debian-libreoffice (optional)
+
+#### Downloading ewsdocker/debian-libreoffice (optional)  
+
 Although downloading the **ewsdocer/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
 
     docker pull ewsdocker/debian-libreoffice
@@ -13,23 +15,25 @@ will download the **latest** version to the docker _host_.  The following comman
     docker pull ewsdocker/debian-libreoffice:1.0.2  
 
 will download the **1.0.2** version of the docker _image_.  
-____  
-### Installing the _Run_ script
-The following command will install the **debian-libreoffice.run** script into the designated **/userbin** folder on the docker host:
 
-    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-libreoffice /usr/local/bin/libresetup
-
-After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
 ____  
-#### debian-libreoffice.run  
+
+#### Installing the _Run_ script and LibreOffice Application icons  
+
+The following command will install the **office.run** script into the designated **/userbin** folder on the docker host, and copy the **LibreOffice** application icons into the designated **/root** configuration volume (see **office.run**, below):  
+
+    docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/libreoffice:/root ewsdocker/debian-libreoffice setup  
+
+____  
+#### office.run  
 
 Assuming that the following volume definition 
 
     -v ${HOME}/bin:/userbin  
 
-as shown in the example above, the **debian-libreoffice.run** script can be started with  
+as shown in the example above, the **office.run** script can be started with  
 
-    ~/bin/debian-libreoffice.run
+    ~/bin/office.run
 
 The script is a sample and should be modified for personal use.  Refer to the discussion below.
 
@@ -44,6 +48,13 @@ The script is a sample and should be modified for personal use.  Refer to the di
            ewsdocker/debian-libreoffice:latest  
 
 ____  
+
+#### LibreOffice Application Icons  
+
+The **LibreOffice** application icons are copied from the installation to the location designated as the **/root** (configuration) volume, in a folder named _icons_.  
+
+____  
+
 ### Mapping docker host resources to the docker container
 The following is a list of exposed volumes and the intended use:
 

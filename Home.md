@@ -24,12 +24,12 @@ Latest and Stable Versions.
     </tr>
     <tr>
       <td><b>Edge</b></td>
-      <td>1.1.1</td>
-      <td>6.0.3</td>
+      <td>1.1.2</td>
+      <td>6.0.4</td>
     </tr>
     <tr>
       <td><b>Stable</b></td>
-      <td>1.1.0</td>
+      <td>1.1.1</td>
       <td>6.0.3</td>
     </tr>
     <tr>

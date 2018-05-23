@@ -17,6 +17,12 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
   <tbody>
     <tr>
       <td><b>edge</b></td>
+      <td>1.1.2</td>
+      <td>master</td>
+      <td>6.0.4</td>
+    </tr>
+    <tr>
+      <td><b>latest</b></td>
       <td>1.1.1</td>
       <td>master</td>
       <td>6.0.3</td>

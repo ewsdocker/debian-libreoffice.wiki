@@ -51,13 +51,13 @@ ____
 <table>
  <tr>
   <th>
-   Quick Start
+   <u>Quick Start</u>
    <br>
-   <u>Create an ewsdocker/debian-libreoffice Container</u>
+   Create an ewsdocker/debian-libreoffice Container
   </th>  
  </tr>
  <tr>
-  <td>The information on this page has been tailored to get the **ewsdocker/debian-libreoffice** container "up and running" as quickly as possible.</td>  
+  <td>The information on this page has been tailored to get the <b>ewsdocker/debian-libreoffice</b> container <i>up-and-running</i> as quickly as possible.</td>  
  </tr>
 </table>
 

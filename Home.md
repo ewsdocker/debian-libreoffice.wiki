@@ -90,14 +90,14 @@ ____
  <dd>  
  <br>
  The following command will 
- <ol>  
-  <li>Install the <b>debian-office.run</b> script into the designated <b>/userbin</b> folder on the docker host;  
+ <ul>  
+  <li>install the <b>debian-office.run</b> script into the designated <b>/userbin</b> folder on the docker host;  
   </li>  
-  <li>On version 1.1.1, or newer, copy the <b>LibreOffice</b> application hi-color, scalable icons into the designated <b>/root</b> configuration volume; and  
+  <li>on version <i>1.1.1</i>, or newer, copy the <b>LibreOffice</b> application hi-color, scalable icons into the designated <b>/root</b> configuration volume; and  
   </li>  
-  <li>On version 1.1.2, or newer, install a <b>docker-libreoffice.desktop</b> file in the same folder as the icons (<i>${HOME}/.config/docker/libreoffice</i>), and copies the associated <b>debian-libreoffice.run</b> script to the specified <i>/userbin</i> folder.  
+  <li>on version <i>1.1.2</i>, or newer, install a <b>docker-libreoffice.desktop</b> template file in <i>${HOME}/.config/docker/libreoffice</i>, and copies the associated <b>debian-libreoffice.run</b> script to the specified <i>/userbin</i> folder.  
   </li>  
-  </ol>  
+  </ul>  
   </dd>  
  </dt>  
 </dl>  
@@ -213,18 +213,19 @@ ____
 
 <table>
   <tr>
-    <td ><b>/workspace</b></td>
+    <td ><b>/document</b></td>
     <td>
-      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
+      A user-defined directory that maps the <b>/document</b> directory on the docker <i>container</i> to a directory on the docker <i>host<i>.
+      <br>
     </td>
   </tr>
   <tr>
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/Documents:/document</b>
       <br><br>
-      will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
+      will map the <b>/document</b> directory on the docker <i>container</i> to the user's <b>~/Documents</b> directory on the docker <i>host</i>.
     </td>
   </tr>
 </table>  
@@ -253,39 +254,18 @@ ____
 
 <table>
   <tr>
-    <td ><b>/library</b></td>
+    <td ><b>/workspace</b></td>
     <td>
-      A user-defined directory that maps the <b>/library</b> directory on the docker <i>container</i> to a directory on the docker <i>host<i>.
-      <br>
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr>
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
       <br><br>
-      will map the <b>/library</b> directory on the docker <i>container</i> to the <b>/usr/local/share/library</b> directory on the docker <i>host</i>.
-    </td>
-  </tr>
-</table>  
-
-____  
-
-<table>
-  <tr>
-    <td ><b>/source</b></td>
-    <td>
-      A user-defined directory that maps the <b>/source</b> directory on the docker <i>container</i> to a directory on the docker <i>host</i>.<br>
-    </td>
-  </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/Documents:/source</b>
-      <br><br>
-      will map the <b>/source</b> dirctory on the docker <i>container</i> to the user's <b>${HOME}/Documents</b> directory on the docker <i>host</i>.
+      will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
 </table>  
@@ -294,7 +274,7 @@ ____
 
 <b><u>Persistence</b></u>  
 
-In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
+In order to persist the LibreOffice application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
     -v ${HOME}/.config/dockerlibreoffice:/root  
 

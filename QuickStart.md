@@ -81,11 +81,11 @@ ____
 
 <b><u>Modify debian-libreoffice.run</u></b>  
 
-Assuming that the following volume definition  
+Assume the following volume definition  
 
     -v ${HOME}/bin:/userbin  
 
-as shown in <b><i>Installing docker host scripts</i></b> above, the **debian-libreoffice.run** script can be started with  
+was used in the <i>setup</i> step, the **debian-libreoffice.run** script may be started manually with  
 
     ~/bin/debian-libreoffice.run  
 

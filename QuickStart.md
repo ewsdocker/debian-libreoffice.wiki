@@ -73,7 +73,9 @@ The file should be edited prior to moving it to the applications folder.  The 2 
 
         cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop /usr/share/applications  
         chmod 644 /usr/share/applications/docker-libreoffice.desktop  
-  
+
+The specified icon for <b>LibreOffice</b> will be available in the <i>Office</i> category of panel menu selections.  
+
 ____  
 
 

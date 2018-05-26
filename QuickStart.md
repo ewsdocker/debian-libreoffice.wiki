@@ -70,14 +70,15 @@ The file should be edited prior to moving it to the applications folder.  The 2 
 <dt>Install the .desktop template file (optional)</dt>  
  <dd>
  <br>  
- The <b>docker-libreoffice.desktop</b> file should be moved to the <i>/usr/share/applications</i> folder and given <i>644</i> permissions:  
+ The <b>docker-libreoffice.desktop</b> template file should be moved to the <i>~/.local/share/applications</i> folder and given <i>644</i> permissions:  
  </dd>  
 </dt>  
 </dl>  
 
 
-        cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop /usr/share/applications  
-        chmod 644 /usr/share/applications/docker-libreoffice.desktop  
+        mkdir -p ~/.local/share/applications
+        cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop ~/.local/share/applications  
+        chmod 644 ~/.local/share/applications/docker-libreoffice.desktop  
 
 The specified icon for <b>LibreOffice</b> will be available in the <i>Office</i> category of panel menu selections.  
 
@@ -110,7 +111,7 @@ ____
 
 <b><u>docker-office-start.run</u></b>  
 
-Beginning with <i>version 1.1.2</i>, the <b>docker-office-start.run</b> script is included in the container, and is copied to the specified <b>/userbin</b> volume during setup, and is used by the <b>docker-libreoffice.desktop</b> template to create/start the <b>debian-libreoffice</b> container.  
+Beginning with <i>version 1.1.2</i>, the <b>docker-office-start.run</b> script is included in the container, and is copied to the specified <b>/userbin</b> volume during setup. The script is used by the <b>docker-libreoffice.desktop</b> template to create and/or start the <b>debian-libreoffice</b> container.  
 <br>
 <b>docker-office-start.run</b> may be used to automatically create and run a new container, or start an existing stopped <b>debian-libreoffice</b> container.  
 

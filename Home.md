@@ -1,19 +1,15 @@
-<table width="100%">
- <tr>
-  <th>
-   <h4><u>ewsdocker/debian-libreoffice</u><h4>
-   <br>
-   LibreOffice in a Debian image.
-  </th>  
- </tr>
-</table>
-
+<h1><u><b>ewsdocker/debian-libreoffice</b></u></h1>  
+  
+__LibreOffice in a Debian image.__  
 ____  
 
-Latest and Stable Versions.  
+<ul>
 
 <table>
   <thead>
+    <tr>
+      <th colspan="3">Latest and Stable Versions.<br></th>
+    </tr>
     <tr>
       <th>Label</th>
       <th>Version</th>
@@ -49,6 +45,7 @@ Latest and Stable Versions.
     </tr>
   </tbody>
 </table>  
+</ul>  
 
 **docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly **unstable**.  
 
@@ -72,20 +69,28 @@ ____
 
 <b><u>Downloading ewsdocker/debian-libreoffice</u></b> (optional)  
 
-Although downloading the **ewsdocker/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), but it can take a while to download, even on a fast connection to the Internet.  
+Although downloading the **ewsdocker/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), but it can take a while to download, even on a fast connection to the Internet.
+<ul>
 
     docker pull ewsdocker/debian-libreoffice
 
+</ul>  
+
 will download the **latest** version to the docker _host_.  The following command
+<ul>
 
     docker pull ewsdocker/debian-libreoffice:1.1.2  
 
+</ul>  
+
 will download the **1.1.2** version of the docker _image_.  
 
-<u>Note</u>:  If a <i>tag</i> version other than <i>latest</i> is pulled, it must be re-tagged to <i>latest</i>, or the associated scripts will not work without modification.  
+<u>Note</u>:  If a <i>tag</i> version other than <i>latest</i> is pulled, it must be re-tagged to <i>latest</i>, or the associated scripts will not work without modification.
+<ul>
 
     docker tag ewsdocker/debian-libreoffice:1.1.2 ewsdocker/debian-libreoffice:latest  
 
+</ul>  
 
 ____  
 
@@ -105,13 +110,11 @@ ____
   <li>on version <i>1.1.2</i>, or newer, install a <b>docker-libreoffice.desktop</b> template file in <i>${HOME}/.config/docker/libreoffice</i>, and copies the associated <b>debian-libreoffice.run</b> script to the specified <i>/userbin</i> folder.  
   </li>  
   </ul>  
+
+    docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/docker/libreoffice:/root ewsdocker/debian-libreoffice setup  
+
   </dd>  
  </dt>  
-</dl>  
-
-        docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/docker/libreoffice:/root ewsdocker/debian-libreoffice setup  
-
-<dl>  
 <dt>Modify the .desktop template (optional)</dt>  
  <dd>  
  <br>  
@@ -120,31 +123,31 @@ The <b>docker-libreoffice.desktop</b> application template file is 100% compatab
 The file should be edited prior to moving it to the applications folder.  The 2 fields which need modification are  
  </dd>  
 </dt>  
-</dl>  
+<ul>  
 
-        Exec=/home/jay/bin/docker-office-start.run  
-        Icon=/home/jay/.config/docker/libreoffice/icons/libreoffice6.0-writer.svg  
+    Exec=/home/jay/bin/docker-office-start.run  
+    Icon=/home/jay/.config/docker/libreoffice/icons/libreoffice6.0-writer.svg  
 
-<ul><dl>  
  <dt>Exec</dt>  
  <dd>Change to point to the location of the <b>debian-office-start.run</b> script.</dd>  
  <dt>Icon</dt>  
  <dd>Change to the location of the selected icon on the docker host.</dd>  
-</dl></ul>
+</ul>
 
-<dl>  
 <dt>Install the .desktop template file (optional)</dt>  
  <dd>
  <br>  
  The <b>docker-libreoffice.desktop</b> template file should be moved to the <i>~/.local/share/applications</i> folder and given <i>644</i> permissions:  
  </dd>  
 </dt>  
-</dl>  
+<ul>  
 
+    mkdir -p ~/.local/share/applications
+    cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop ~/.local/share/applications  
+    chmod 644 ~/.local/share/applications/docker-libreoffice.desktop  
 
-        mkdir -p ~/.local/share/applications
-        cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop ~/.local/share/applications  
-        chmod 644 ~/.local/share/applications/docker-libreoffice.desktop  
+</ul>
+</dl>
 
 The specified icon for <b>LibreOffice</b> will be available in the <i>Office</i> category of panel menu selections.  
 
@@ -153,15 +156,22 @@ ____
 
 <b><u>Modify debian-libreoffice.run</u></b>  
 
-Assuming the following volume definition  
+Assuming the following volume definition
+<ul>
 
     -v ${HOME}/bin:/userbin  
 
-was used in the <i>setup</i> step, the **debian-libreoffice.run** script may be started manually with  
+</ul>  
+
+was used in the <i>setup</i> step, the **debian-libreoffice.run** script may be started manually with
+<ul>
 
     ~/bin/debian-libreoffice.run  
 
+</ul>  
+
 The script is a sample and should be modified for personal use.  Refer to the discussion below.  
+<ul>
 
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -172,6 +182,7 @@ The script is a sample and should be modified for personal use.  Refer to the di
                -v ${HOME}/Documents:/documents \
                --name=debian-libreoffice \
            ewsdocker/debian-libreoffice:latest  
+</ul>  
 
 ____  
 
@@ -200,6 +211,7 @@ ____
 <b><u>LibreOffice Application Icons</u></b> (<i>Version 1.1.1, or newer</i>)  
 
 The <b>LibreOffice</b> application icons are copied from the installation location on the container to the location designated as the <b>/root</b> (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/docker/libreoffice/icons_ folder:
+<ul>
 
     libreoffice6.0-base.svg
     libreoffice6.0-calc.svg
@@ -209,6 +221,8 @@ The <b>LibreOffice</b> application icons are copied from the installation locati
     libreoffice6.0-math.svg
     libreoffice6.0-startcenter.svg
     libreoffice6.0-writer.svg
+
+</ul>  
 
 ____  
 
@@ -282,26 +296,35 @@ ____
 <b><u>Persistence</b></u>  
 
 In order to persist the LibreOffice application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
+<ul>
 
     -v ${HOME}/.config/dockerlibreoffice:/root  
+
+</ul>  
 
 Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/libreoffice** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
 
 <b><u>Timestamps</b></u>  
 It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
+<ul>
 
     -v /etc/localtime:/etc/localtime:ro  
+
+</ul>  
 
 ____  
 
 <b><u>About the X11 Server / GUI Stack</b></u>  
 
 The <b>ewsdocker/debian-libreoffice</b> image is built on the [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker image, which provides the <b>X11-Server</b> stack and several <b>GUI</b> system elements.  The <b>X11-Server</b> stack is configured in the <i>docker run</i> command as follows:
+<ul>
 
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+
+</ul>  
 
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  

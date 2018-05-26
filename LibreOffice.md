@@ -1,4 +1,4 @@
-## LibreOffice
+<h2><u><b>LibreOffice</b></u></h2>  
 
 The latest **LibreOffice** release for Linux is loaded and installed from the <a href="http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/"><b>LibreOffice Repository</b></a> (mirror):
 

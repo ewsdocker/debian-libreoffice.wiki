@@ -51,8 +51,9 @@ ____
 <table>
  <tr>
   <th>
-   <h2><u>Quick Start</u></h2>
-   <h3>Create an ewsdocker/debian-libreoffice Container</h3>
+   Quick Start
+   <br>
+   <u>Create an ewsdocker/debian-libreoffice Container</u>
   </th>  
  </tr>
  <tr>

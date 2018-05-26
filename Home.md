@@ -45,12 +45,12 @@ Latest and Stable Versions.
 
 **docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly **unstable**.  
 
-Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-libreoffice/tags/) page.  
-
 Details of the meaning of the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
 ____  
 
-### Download and Install ewsdocker/debian-libreoffice
+<center><h1><u>Quick Start</u></h1></center>  
+
+<center><h2>Create an ewsdocker/debian-libreoffice Container</h2></center>  
 
 The information on this page has been tailored to get the **ewsdocker/debian-libreoffice** container "up and running" as quickly as possible.  
 

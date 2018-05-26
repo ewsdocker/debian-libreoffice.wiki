@@ -65,7 +65,7 @@ ____
 
 <b><u>Downloading ewsdocker/debian-libreoffice</u></b> (optional)  
 
-Although downloading the **ewsdocker/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+Although downloading the **ewsdocker/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), but it can take a while to download, even on a fast connection to the Internet.  
 
     docker pull ewsdocker/debian-libreoffice
 

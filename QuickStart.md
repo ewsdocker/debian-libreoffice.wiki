@@ -31,7 +31,7 @@ ____
   </li>  
   <li>On version 1.1.1, or newer, copy the <b>LibreOffice</b> application hi-color, scalable icons into the designated <b>/root</b> configuration volume; and  
   </li>  
-  <li>On version 1.1.2, or newer, install a <b>docker-libreoffice.desktop</b> file in the same folder as the icons (<i>${HOME}/.config/docker/libreoffice</i>).  
+  <li>On version 1.1.2, or newer, install a <b>docker-libreoffice.desktop</b> file in the same folder as the icons (<i>${HOME}/.config/docker/libreoffice</i>), and copies the associated <b>debian-libreoffice.run</b> script to the specified <i>/userbin</i> folder.  
   </li>  
   </ol>  
   </dd>  
@@ -76,13 +76,14 @@ The file should be edited prior to moving it to the applications folder.  The 2 
   
 ____  
 
+
 <b><u>Modify debian-libreoffice.run</u></b>  
 
 Assuming that the following volume definition  
 
     -v ${HOME}/bin:/userbin  
 
-as shown in "Installing docker host scripts" above, the **debian-libreoffice.run** script can be started with  
+as shown in <b><i>Installing docker host scripts</i></b> above, the **debian-libreoffice.run** script can be started with  
 
     ~/bin/debian-libreoffice.run  
 

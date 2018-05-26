@@ -16,6 +16,11 @@ will download the **latest** version to the docker _host_.  The following comman
 
 will download the **1.1.2** version of the docker _image_.  
 
+<u>Note</u>:  If a <i>tag</i> version other than <i>latest</i> is pulled, it must be re-tagged to <i>latest</i>, or the associated scripts will not work without modification.  
+
+    docker tag ewsdocker/debian-libreoffice:1.1.2 ewsdocker/debian-libreoffice:latest  
+
+
 ____  
 
 
@@ -41,10 +46,10 @@ ____
         docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/docker/libreoffice:/root ewsdocker/debian-libreoffice setup  
 
 <dl>  
-<dt>Modify the .desktop file (optional)</dt>  
+<dt>Modify the .desktop template (optional)</dt>  
  <dd>  
  <br>  
-The <b>docker-libreoffice.desktop</b> application definition file is 100% compatable with <i>LXDE</i> and <i>MATE</i> desktops, and should be compatable with <i>GNOME</i> desktop.  
+The <b>docker-libreoffice.desktop</b> application template file is 100% compatable with <i>LXDE</i> and <i>MATE</i> desktops, and should be compatable with <i>GNOME</i> desktop.  
 <br><br>
 The file should be edited prior to moving it to the applications folder.  The 2 fields which need modification are  
  </dd>  
@@ -62,7 +67,7 @@ The file should be edited prior to moving it to the applications folder.  The 2 
 </dl></ul>
 
 <dl>  
-<dt>Install the .desktop file (optional)</dt>  
+<dt>Install the .desktop template file (optional)</dt>  
  <dd>
  <br>  
  The <b>docker-libreoffice.desktop</b> file should be moved to the <i>/usr/share/applications</i> folder and given <i>644</i> permissions:  
@@ -81,7 +86,7 @@ ____
 
 <b><u>Modify debian-libreoffice.run</u></b>  
 
-Assume the following volume definition  
+Assuming the following volume definition  
 
     -v ${HOME}/bin:/userbin  
 
@@ -114,7 +119,7 @@ Beginning with <i>version 1.1.2</i>, the <b>docker-office-start.run</b> script i
 
 <ol>
   <li>
-   Checks for a container running with the name <i>debian-libreoffice</i>.  If it is running, it emits a message, and exits without doing anything; otherwise
+   Checks for a running container with the name <i>debian-libreoffice</i>.  If it is running, it emits a message, and exits without doing anything; otherwise
   </li>
   <li>
    Searches for the existence of a container with the name <i>debian-libreoffice</i>. If it exists, it starts the container with <b>docker start</b>, and exits; if not,
@@ -125,7 +130,7 @@ Beginning with <i>version 1.1.2</i>, the <b>docker-office-start.run</b> script i
 
 ____  
 
-<b><u>LibreOffice Application Icons</u></b> (_Version 1.1.1, or newer_)  
+<b><u>LibreOffice Application Icons</u></b> (<i>Version 1.1.1, or newer</i>)  
 
 The <b>LibreOffice</b> application icons are copied from the installation location on the container to the location designated as the <b>/root</b> (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/docker/libreoffice/icons_ folder:
 

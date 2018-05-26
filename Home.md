@@ -48,9 +48,9 @@ Latest and Stable Versions.
 Details of the meaning of the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
 ____  
 
-<center><h1><u>Quick Start</u></h1></center>  
+<center><h2><u>Quick Start</u></h2></center>  
 
-<center><h2>Create an ewsdocker/debian-libreoffice Container</h2></center>  
+<center><h3>Create an ewsdocker/debian-libreoffice Container</h3></center>  
 
 The information on this page has been tailored to get the **ewsdocker/debian-libreoffice** container "up and running" as quickly as possible.  
 

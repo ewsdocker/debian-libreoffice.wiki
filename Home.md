@@ -1,6 +1,13 @@
-## ewsdocker/debian-libreoffice
+<table width="100%">
+ <tr>
+  <th>
+   <h4><u>ewsdocker/debian-libreoffice</u><h4>
+   <br>
+   LibreOffice in a Debian image.
+  </th>  
+ </tr>
+</table>
 
-__LibreOffice in a Debian image.__  
 ____  
 
 Latest and Stable Versions.  

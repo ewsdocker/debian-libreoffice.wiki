@@ -29,4 +29,4 @@ ____
 To make it easier to move files between the docker _host_ and the docker _container_ an additional folder, such as <b>/source</b> or <b>/library</b>, could be set up as an interface to the docker _host_ file system.  Refer to the [Home / Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki) Wiki page for information about creating this mapping.  
 
 ____  
-[LibreOffice&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags)  
+[LibreOffice&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  

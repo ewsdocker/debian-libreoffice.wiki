@@ -240,15 +240,17 @@ ____
       <br>
     </td>
   </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/Documents:/document</b>
-      <br><br>
-      will map the <b>/document</b> directory on the docker <i>container</i> to the user's <b>~/Documents</b> directory on the docker <i>host</i>.
-    </td>
-  </tr>
+ <tr>
+  <td colspan=2>
+  For example,
+  <ul>
+
+    -v ${HOME}/Documents:/document
+
+   </ul>
+  will map the <b>/document</b> directory on the docker <i>container</i> to the user's <b>~/Documents</b> directory on the docker <i>host</i>.
+  </td>
+ </tr>
 </table>  
 
 ____  
@@ -260,13 +262,16 @@ ____
       Maps the <b>/userbin</b> directory on the docker <i>container</i> to the <b>bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
-      <br><br>
-      will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
+ <tr>
+  <td colspan=2>
+  For example,
+  <ul>
+
+    -v ${HOME}/bin:/userbin
+
+  </ul>  
+
+  will map the <b>/userbin</b> directory on the docker <i>container> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
 </table>  
@@ -279,14 +284,17 @@ ____
     <td>
       Maps the <b>/workspace</b> directory on the docker <i>container</i> to the <b>workspace</b> directory on the docker <i>host</i>.
     </td>
-  </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
-      <br><br>
-      will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
+ </tr>
+ <tr>
+  <td colspan=2>
+  For example,
+  <ul>
+
+    -v ${HOME}/workspace:/workspace
+    
+  </ul>  
+
+  will map the <b>/workspace</b> directory on the docker <i>container> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
 </table>  

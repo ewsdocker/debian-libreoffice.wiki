@@ -1,6 +1,6 @@
 <h2><u><b>Install Additional Language and Help Packs</b></u></h2>  
 
-The **ewsdocker/debian-libreoffice** image is pre-loaded with <i>U.S. English</i> (<i>en-US</i>) <b><i>language / help packs</i></b>.  Additional <b><i>language/help packs</i></b> can be installed in the running container.
+The **ewsdocker/debian-libreoffice** image is pre-loaded with <i>U.S. English</i> (<i>en-US</i>) <b><i>language / help packs</i></b>.  Additional <b><i>language / help packs</i></b> can be installed in the running container.
 
 <h3><u>Determine the Lanuage Package Country Abbreviation</u></h3>  
 
@@ -22,7 +22,7 @@ ____
 
 The <b>addLanguage</b> script will download and install the requested <b><i>language / help packs</i></b>.  The script should only be executed when the <b>ewsdocker/debian-libreoffice</b> container is running.  
 
-The general syntax for the addLanguage execute command is
+The general syntax for the <b>addLanguage</b> execute command is
 <ul>
 
     docker exec -it debian-libreoffice addLanguage lang=abbrev [ quiet=0|1 ]  

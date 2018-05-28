@@ -10,15 +10,9 @@ If a need arises for a command-line interface, maybe to install an additional La
     docker exec -it debian-libreoffice /bin/bash  
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.<br><br></li>  
-  <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which may have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).<br><br></li>  
+  <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which should have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).<br><br></li>  
   <li>To exit the command-line interface, type <b>exit</b> at the command prompt.<br><br></li>  
 </ol>  
-
-____  
-
-<h2><b><u>A Hint</u></b></h2>
-
-To make it easier to move files between the docker _host_ and the docker _container_ an additional folder, such as <b>/source</b> or <b>/library</b>, could be set up as an interface to the docker _host_ file system.  Refer to the [Home / Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki) Wiki page for information about creating this mapping.  
 
 ____  
 [LibreOffice&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  

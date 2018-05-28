@@ -16,14 +16,6 @@ If a need arises for a command-line interface, maybe to install an additional La
 
 ____  
 
-<h2><b><u>Persisting Container Modifications</u></b></h2>  
-
-The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
-
-Performing a **docker commit** command on the running container will save the container configuration in a new docker image.  Refer to the [Docker Commit - Commit a container](https://docs.docker.com/engine/reference/commandline/commit/#commit-a-container) example at [Docker Docs](https://docs.docker.com/).
-
-____  
-
 <h2><b><u>A Hint</u></b></h2>
 
 To make it easier to move files between the docker _host_ and the docker _container_ an additional folder, such as <b>/source</b> or <b>/library</b>, could be set up as an interface to the docker _host_ file system.  Refer to the [Home / Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki) Wiki page for information about creating this mapping.  

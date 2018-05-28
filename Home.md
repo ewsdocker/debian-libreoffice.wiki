@@ -21,12 +21,12 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>Latest</b></td>
-      <td>1.1.1</td>
-      <td>6.0.3</td>
+      <td><b>Edge</b></td>
+      <td>1.1.3</td>
+      <td>6.0.4</td>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
+      <td><b>Latest</b></td>
       <td>1.1.2</td>
       <td>6.0.4</td>
     </tr>

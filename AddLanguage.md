@@ -43,7 +43,7 @@ The following steps should be performed to install new <b><i>language / help pac
 <ol>
  <li>Select the proper language abbreviation, as described above;<br><br>
  </li>
- <li>From the docker host console, connect to the running container named <b>debian-libreoffice</b>:
+ <li>From the docker host console, connect to the <b><i>running</i></b> container named <b>debian-libreoffice</b>:
  
     docker exec -it debian-libreoffice addLanguage lang=abbrev [ quiet=0|1 ]  
 

@@ -301,9 +301,9 @@ ____
 
 ____  
 
-<b><u>Persistence</b></u>  
+<b><u>LibreOffice State Persistence</b></u>  
 
-In order to persist the LibreOffice application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
+In order to persist the <b>LibreOffice</b> application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 <ul>
 
     -v ${HOME}/.config/dockerlibreoffice:/root  
@@ -314,6 +314,7 @@ Since the information is stored in the docker _container_ **/root** directory, t
 ____  
 
 <b><u>Timestamps</b></u>  
+
 It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
 <ul>
 

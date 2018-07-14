@@ -21,35 +21,17 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
-      <td>1.1.3</td>
-      <td>6.0.4</td>
-    </tr>
-    <tr>
       <td><b>Latest</b></td>
-      <td>1.1.2</td>
-      <td>6.0.4</td>
+      <td>1.1.6</td>
+      <td>6.0.5</td>
     </tr>
-    <tr>
-      <td><b>Stable</b></td>
-      <td>1.1.1</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>0.1.0-stable</b></td>
-      <td>0.1.0</td>
-      <td>5.4.6</td>
-    </tr>
-    <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
   </tbody>
 </table>  
 </ul>  
 
-**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly **unstable**.  
-
-Details of the meaning of the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
+Details of the meaning of other the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
 ____  
 
 <table>

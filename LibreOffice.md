@@ -3,7 +3,7 @@
 The latest **LibreOffice** release for Linux is loaded and installed from the <a href="http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/"><b>LibreOffice Repository</b></a> (mirror):
 <ul>
 
-    OFFICE_VER=6.0.4  
+    OFFICE_VER=6.0.5  
     mkdir -p /usr/local/share/libreoffice  
     cd /usr/local/share/libreoffice  
     wget -q http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb.tar.gz  

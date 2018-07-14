@@ -16,21 +16,32 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
   </thead>
   <tbody>
     <tr>
-      <td><b>latest</b></td>
-      <td>1.1.2</td>
+      <td><b>edge</b></td>
+      <td>1.1.6</td>
       <td>master</td>
-      <td>6.0.4</td>
+      <td>6.0.5</td>
     </tr>
     <tr>
-      <td><b>edge</b></td>
-      <td>1.1.3</td>
+      <td><b>latest</b></td>
+      <td>1.1.6</td>
+      <td>master</td>
+      <td>6.0.5</td>
+    </tr>
+    <tr>
+      <td><b>stable</b></td>
+      <td>1.1.5</td>
       <td>master</td>
       <td>6.0.4</td>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
+      <td><b>1.1.6</b></td>
+      <td>1.1.6</td>
+      <td>master</td>
+      <td>6.0.5</td>
+    </tr>
     <tr>
-      <td><b>1.1.3</b></td>
-      <td>1.1.3</td>
+      <td><b>1.1.5</b></td>
+      <td>1.1.5</td>
       <td>master</td>
       <td>6.0.4</td>
     </tr>

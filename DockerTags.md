@@ -40,66 +40,6 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <td>6.0.4</td>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
-    <tr>
-      <td><b>1.1.2</b></td>
-      <td>1.1.2</td>
-      <td>master</td>
-      <td>6.0.4</td>
-    </tr>
-    <tr>
-      <td><b>1.1.1</b></td>
-      <td>1.1.1</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>1.1.0-stable</b></td>
-      <td>1.1.10-stable</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>1.1.0</b></td>
-      <td>1.1.0</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>1.0.6</b></td>
-      <td>1.0.6</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>1.0.7</b></td>
-      <td>1.0.7</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td><b>1.0.6</b></td>
-      <td>1.0.6</td>
-      <td>master</td>
-      <td>6.0.3</td>
-    </tr>
-    <tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
-    <tr>
-      <td><b>0.1.0-stable</b></td>
-      <td>0.1.0-stable</td>
-      <td>master</td>
-      <td>5.4.6</td>
-    </tr>
-    <tr>
-      <td><b>0.0.7</b></td>
-      <td>0.0.7</td>
-      <td>master</td>
-      <td>5.4.6</td>
-    </tr>
-    <tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
   </tbody>
 </table>  
 

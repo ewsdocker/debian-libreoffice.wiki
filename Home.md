@@ -1,6 +1,21 @@
 <h1><u><b>ewsdocker/debian-libreoffice</b></u></h1>  
   
 __LibreOffice in a Debian image.__  
+
+<table>
+  <tr>
+    <th colspan="3">NOTE</th>
+  </tr>
+  <tr>
+    <td>&nbsp;&nbsp;</td>
+    <td>
+      <ul><b>ewsdocker/debian-libreoffice</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
+      </ul> 
+    </td>
+    <td>&nbsp;&nbsp;</td>
+  </tr>
+</table>  
+
 ____  
 
 <ul>

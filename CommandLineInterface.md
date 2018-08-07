@@ -15,4 +15,4 @@ If a need arises for a command-line interface, maybe to install an additional La
 </ol>  
 
 ____  
-[LibreOffice&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  
+[Quick Start&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  

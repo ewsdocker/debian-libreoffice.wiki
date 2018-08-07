@@ -23,25 +23,30 @@ ____
 <table>
   <thead>
     <tr>
-      <th colspan="3">Latest and Stable Versions.<br></th>
+      <th colspan=4>&nbsp;</th>
     </tr>
     <tr>
-      <th>Label</th>
-      <th>Version</th>
+      <th>Docker Tag</th>
+      <th>Git Tag</th>
+      <th>debian-openjre</th>
       <th>LibreOffice</th>
     </tr>
   </thead>
   <tbody>
+    <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
-      <td colspan=4>&nbsp;</td>
+      <th><b>edge</b></th>
+      <th>9.5.1</th>
+      <th>9.5.3</th>
+      <th>6.0.5</th>
     </tr>
     <tr>
-      <td><b>Latest</b></td>
-      <td>1.1.6</td>
-      <td>6.0.5</td>
+      <th><b>9.5.0</b></th>
+      <th>9.5.0</th>
+      <th>9.5.2</th>
+      <th>6.0.5</th>
     </tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
+    <tr><td colspan="4">&nbsp;</td></tr>
   </tbody>
 </table>  
 </ul>  
@@ -335,4 +340,4 @@ The <b>ewsdocker/debian-libreoffice</b> image is built on the [ewsdocker/debian-
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
 
-[NEXT&nbsp;&nbsp;==>  LibreOffice](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)  
+[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-libreoffice/wiki/Home)  

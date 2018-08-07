@@ -1,6 +1,6 @@
 ### Docker Tags
 ____
-The following table shows the relationship between the **Docker Tag** name, **GitHub Branch** name, **LibreOffice** version, and **Debian** version:  
+The following table shows the relationship between the **Docker Tag** name, **GitHub Tag** name, **debian-openjre** version, and **LibreOffice** version:  
 
 <table>
   <thead>

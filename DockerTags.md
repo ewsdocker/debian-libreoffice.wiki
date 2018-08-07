@@ -17,23 +17,23 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
   <tbody>
     <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
-      <td><b>edge</b></td>
-      <td>9.5.1</td>
-      <td>9.5.3</td>
-      <td>6.0.5</td>
+      <th><b>edge</b></th>
+      <th>9.5.1</th>
+      <th>9.5.3</th>
+      <th>6.0.5</th>
     </tr>
     <tr>
-      <td><b>9.5.0</b></td>
-      <td>9.5.0</td>
-      <td>9.5.2</td>
-      <td>6.0.5</td>
+      <th><b>9.5.0</b></th>
+      <th>9.5.0</th>
+      <th>9.5.2</th>
+      <th>6.0.5</th>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
-      <td><b>1.1.6</b></td>
-      <td>1.1.6</td>
-      <td>0.1.4</td>
-      <td>6.0.5</td>
+      <th><b>1.1.6</b></th>
+      <th>1.1.6</th>
+      <th>0.1.4</th>
+      <th>6.0.5</th>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
   </tbody>

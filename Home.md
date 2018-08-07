@@ -18,40 +18,21 @@ __LibreOffice in a Debian image.__
 
 ____  
 
-<ul>
+**About the size of the image**  
 
-<table>
-  <thead>
-    <tr>
-      <th colspan=4>&nbsp;</th>
-    </tr>
-    <tr>
-      <th>Docker Tag</th>
-      <th>Git Tag</th>
-      <th>debian-openjre</th>
-      <th>LibreOffice</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td colspan="4">&nbsp;</td></tr>
-    <tr>
-      <th><b>edge</b></th>
-      <th>9.5.1</th>
-      <th>9.5.3</th>
-      <th>6.0.5</th>
-    </tr>
-    <tr>
-      <th><b>9.5.0</b></th>
-      <th>9.5.0</th>
-      <th>9.5.2</th>
-      <th>6.0.5</th>
-    </tr>
-    <tr><td colspan="4">&nbsp;</td></tr>
-  </tbody>
-</table>  
-</ul>  
+The main design specifications of the <b>ewsdocker</b> desktop application images are:  
+<ol>
+ <li>Provide the same desktop experience as the user would have on a full application installation on a host desktop (including desktop menu interface, audio, video, multimedia, ...);</li>
+ <li>Install the latest release directly from the software vendor's repository, or a certified mirror, reducing dependencies on host operating system implementations of the application;</li>
+ <li>Leverage <b>Docker</b> container capabilities to 
+ <ol type="a">
+  <li>provide isolation of the <b>Docker</b> container applications from the <b>Docker</b> host;</li>
+ <li>provide persistence of application settings between <b>docker run</b> commands, and between future releases, allowing fast container deletion and re-creation; and</li><li>quickly perform container replications, container updates, and recovery from software malfunction/corruption.</li></ol></ol>
 
-Details of the meaning of other the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
+Most of the <b>ewsdocker</b> desktop application images are based on the latest <b>Debian</b> docker image, since fewer problems have been encountered when implementing the desktop applications on that platform.  
+<br>
+Obviously, these <b>Docker</b> images tend to be rather large compared to most <b>Docker</b> images. It may take a bit longer to download, but the convenience of having the application in a <b>docker image</b> is worth the small, (usually) one time investment in download time.
+
 ____  
 
 <table>
@@ -69,147 +50,160 @@ ____
 
 ____  
 
-<b><u>Downloading ewsdocker/debian-libreoffice</u></b> (optional)  
+**Installing ewsdocker/debian-libreoffice**  
 
-Although downloading the **ewsdocker/debian-libreoffice** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), but it can take a while to download, even on a fast connection to the Internet.
-<ul>
+The following scripts will download the the selected **ewsdocker/debian-libreoffice** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
-    docker pull ewsdocker/debian-libreoffice
+The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
-</ul>  
+<dl>
+ <dt>ewsdocker/debian-libreoffice:9.5.0</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.0:/root \
+               --name=debian-libreoffice-9.5.0 \
+           ewsdocker/debian-libreoffice:9.5.0 lms-setup  
 
-will download the **latest** version to the docker _host_.  The following command
-<ul>
-
-    docker pull ewsdocker/debian-libreoffice:1.1.2  
-
-</ul>  
-
-will download the **1.1.2** version of the docker _image_.  
-
-<u>Note</u>:  If a <i>tag</i> version other than <i>latest</i> is pulled, it must be re-tagged to <i>latest</i>, or the associated scripts will not work without modification.
-<ul>
-
-    docker tag ewsdocker/debian-libreoffice:1.1.2 ewsdocker/debian-libreoffice:latest  
-
-</ul>  
-
-____  
-
-
-<b><u>Setup ewsdocker/debian-libreoffice</u></b>  
-
-<dl>  
-<dt>Installing docker host scripts</dt>  
- <dd>  
- <br>
- The following command will 
- <ul>  
-  <li>install the <b>debian-office.run</b> script into the designated <b>/userbin</b> folder on the docker host;  
-  </li>  
-  <li>on version <i>1.1.1</i>, or newer, copy the <b>LibreOffice</b> application hi-color, scalable icons into the designated <b>/root</b> configuration volume; and  
-  </li>  
-  <li>on version <i>1.1.2</i>, or newer, install a <b>docker-libreoffice.desktop</b> template file in <i>${HOME}/.config/docker/libreoffice</i>, and copies the associated <b>debian-libreoffice.run</b> script to the specified <i>/userbin</i> folder.  
-  </li>  
-  </ul>  
-
-    docker run --rm -v ${HOME}/bin:/userbin -v ${HOME}/.config/docker/libreoffice:/root ewsdocker/debian-libreoffice setup  
-
-  </dd>  
- </dt>  
-<dt>Modify the .desktop template (optional)</dt>  
- <dd>  
- <br>  
-The <b>docker-libreoffice.desktop</b> application template file is 100% compatable with <i>LXDE</i> and <i>MATE</i> desktops, and should be compatable with <i>GNOME</i> desktop.  
-<br><br>
-The file should be edited prior to moving it to the applications folder.  The 2 fields which need modification are  
- </dd>  
-</dt>  
-<ul>  
-
-    Exec=/home/jay/bin/docker-office-start.run  
-    Icon=/home/jay/.config/docker/libreoffice/icons/libreoffice6.0-writer.svg  
-
- <dt>Exec</dt>  
- <dd>Change to point to the location of the <b>debian-office-start.run</b> script.</dd>  
- <dt>Icon</dt>  
- <dd>Change to the location of the selected icon on the docker host.</dd>  
-</ul>
-
-<dt>Install the .desktop template file (optional)</dt>  
- <dd>
- <br>  
- The <b>docker-libreoffice.desktop</b> template file should be moved to the <i>~/.local/share/applications</i> folder and given <i>644</i> permissions:  
- </dd>  
-</dt>  
-<ul>  
-
-    mkdir -p ~/.local/share/applications
-    cp ${HOME}/.config/docker/libreoffice/docker-libreoffice.desktop ~/.local/share/applications  
-    chmod 644 ~/.local/share/applications/docker-libreoffice.desktop  
-
-</ul>
+  </dd>
+ </dt>
 </dl>
 
-The specified icon for <b>LibreOffice</b> will be available in the <i>Office</i> category of panel menu selections.  
+Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
+
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Volume</th>
+   <th>Docker Host Directory</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>/userbin</td>
+   <td>~/bin</td>
+  </tr>
+  <tr>
+   <td>/usrlocal</td>
+   <td>~/.local</td>
+  </tr>
+  <tr>
+   <td>/conf</td>
+   <td>~/.config/docker</td>
+  </tr>
+  <tr>
+   <td>/root</td>
+   <td>~/.config/docker/debian-libreoffice-9.5.0</td>
+  </tr>
+ </tbody>
+</table>
+</ul>
+The following table shows the setting of container value(s):  
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Variable</th>
+   <th>Suggested value</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>LMS_BASE</td>
+   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+  </tr>
+ </tbody>
+</table>
+</ul>  
 
 ____  
 
+**Running the installed scripts**
 
-<b><u>Modify debian-libreoffice.run</u></b>  
+After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
+<ol>
+ <li>the execution scripts have been copied to <b>~/bin</b>;</li>
+ <li>the application desktop file(s) have been copied to <b>~/.local/share/applications</b>, and are availablie in any <i>task bar</i> menu;</li>
+ <li>the associated <b>debian-libreoffice-"version"</b> execution script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names.</li>
+</ol> 
 
-Assuming the following volume definition
-<ul>
+____  
 
-    -v ${HOME}/bin:/userbin  
+**Execution scripts**  
 
-</ul>  
 
-was used in the <i>setup</i> step, the **debian-libreoffice.run** script may be started manually with
-<ul>
-
-    ~/bin/debian-libreoffice.run  
-
-</ul>  
-
-The script is a sample and should be modified for personal use.  Refer to the discussion below.  
-<ul>
-
+<dl>
+ <dt>ewsdocker/debian-libreoffice:9.5.0</dt><dd>
+  
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/.config/docker/libreoffice:/root \
-               -v ${HOME}/docker:/workspace \
                -v ${HOME}/Documents:/documents \
-               --name=debian-libreoffice \
-           ewsdocker/debian-libreoffice:latest  
+               -v ${HOME}/workspace-libreoffice-9.5.0:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.0:/root \
+               --name=debian-libreoffice-9.5.0 \
+          ewsdocker/debian-libreoffice:9.5.0  
+
+  </dd>
+ </dt>
+</dl>
+
+____  
+<a name="mapping"></a>  
+
+**Mapping docker host resources to the docker container**  
+
+The following is a list of exposed volumes and the intended use.  
+
+Be aware that any **Docker host directory** or **Docker volume** can be mapped to an arbitrary **Docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory.  
+
+If a listed **Docker container** volume is not provided, it will default to an internal **Docker container** directory, and will not be persisted between <b>docker run</b> commands.  
+
+<ul>
+<table>
+ <tbody>
+  <tr>
+    <td><b>/workspace</b></td>
+    <td>
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the user-defined <b>workspace</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.0:/workspace</b>
+      <br><br>
+      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.0</b> directory on the <b>Docker</b> <i>host</i>.
+    </td>
+  </tr>
+  <tr><td colspan=2>&nbsp;</td></tr>
+  <tr>
+    <td ><b>/documents</b></td>
+    <td>
+      A user-defined directory that maps the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to a directory on the <b>Docker</b> <i>host<i>.
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.0:/library</b>
+      <br><br>
+      will map the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to the <b>~/Documents</b> directory on the <b>Docker</b> <i>host</i>.
+    </td>
+  </tr>
+ </tbody>
+</table>  
 </ul>  
 
 ____  
-
-<b><u>docker-office-start.run</u></b>  
-
-Beginning with <i>version 1.1.2</i>, the <b>docker-office-start.run</b> script is included in the container, and is copied to the specified <b>/userbin</b> volume during setup. The script is used by the <b>docker-libreoffice.desktop</b> template to create and/or start the <b>debian-libreoffice</b> container.  
-<br>
-<b>docker-office-start.run</b> may be used to automatically create and run a new container, or start an existing stopped <b>debian-libreoffice</b> container.  
-
-
-<b>docker-office-start.run</b> performs the following steps to start an <b>ewsdocker/debian-libreoffice</b> container:  
-
-<ol>
-  <li>
-   Checks for a running container with the name <i>debian-libreoffice</i>.  If it is running, it emits a message, and exits without doing anything; otherwise
-  </li>
-  <li>
-   Searches for the existence of a container with the name <i>debian-libreoffice</i>. If it exists, it starts the container with <b>docker start</b>, and exits; if not,
-  <li>
-   Creates a new <b>debian-libreoffice</b> container using the <b>debian-libreoffice.run</b> script.
-  </li>
-</ol>
-
-____  
-
 <b><u>LibreOffice Application Icons</u></b> (<i>Version 1.1.1, or newer</i>)  
 
 The <b>LibreOffice</b> application icons are copied from the installation location on the container to the location designated as the <b>/root</b> (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/docker/libreoffice/icons_ folder:
@@ -340,4 +334,40 @@ The <b>ewsdocker/debian-libreoffice</b> image is built on the [ewsdocker/debian-
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
 
-[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-libreoffice/wiki/Home)  
+<ul>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan=4>&nbsp;</th>
+    </tr>
+    <tr>
+      <th>Docker Tag</th>
+      <th>Git Tag</th>
+      <th>debian-openjre</th>
+      <th>LibreOffice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="4">&nbsp;</td></tr>
+    <tr>
+      <th><b>edge</b></th>
+      <th>9.5.1</th>
+      <th>9.5.3</th>
+      <th>6.0.5</th>
+    </tr>
+    <tr>
+      <th><b>9.5.0</b></th>
+      <th>9.5.0</th>
+      <th>9.5.2</th>
+      <th>6.0.5</th>
+    </tr>
+    <tr><td colspan="4">&nbsp;</td></tr>
+  </tbody>
+</table>  
+</ul>  
+
+Details of the meaning of other the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
+____  
+
+[NEXT&nbsp;&nbsp;==>  LibreOffice](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)  

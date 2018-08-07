@@ -10,5 +10,5 @@ ____
 [GitHub Source](https://github.com/ewsdocker/debian-libreoffice)  
 [Docker Image](https://hub.docker.com/r/ewsdocker/debian-libreoffice/)  
 ____  
-
+[License](https://github.com/ewsdocker/debian-libreoffice/wiki/License)  
 

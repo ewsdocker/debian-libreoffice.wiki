@@ -4,6 +4,7 @@ ____
 [Command Line Interface](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)  
 [Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  
 [Persistence](https://github.com/ewsdocker/debian-libreoffice/wiki/Persistence)  
+[Bleeding-edge Testing](https://github.com/ewsdocker/debian-libreoffice/wiki/EdgeTesting)  
 [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags)  
 ____  
 [GitHub Source](https://github.com/ewsdocker/debian-libreoffice)  

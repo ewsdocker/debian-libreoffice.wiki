@@ -19,4 +19,4 @@ The above command will create a new image named <b>libreoffice-special:1.0</b> i
 Of course, the best way to do persistence is to modify the Dockerfile contents, making the changes more permanent and reproducable.
 
 ____  
-[Add Language&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags)  
+[Add Language&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Bleeding-edge Testing](https://github.com/ewsdocker/debian-libreoffice/wiki/EdgeTesting)  

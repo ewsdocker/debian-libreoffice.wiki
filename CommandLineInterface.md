@@ -1,4 +1,4 @@
-<h2><b><u>Command Line Interface</u></b></h2>  
+<h2><b><u>Command-line Interface</u></b></h2>  
 
 If a need arises for a command-line interface, maybe to install an additional Language / Help pack, do maintenance, etc., perform the following steps  
 

@@ -3,7 +3,9 @@
 The latest **LibreOffice** release for Linux is loaded and installed from the <a href="http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/"><b>LibreOffice Repository</b></a> (mirror):
 <ul>
 
-    OFFICE_VER=6.0.6  
+    OFFICE_VER=6.1.0  
+    OFFICE_LANG_VER=3
+    
     mkdir -p /usr/local/share/libreoffice  
     cd /usr/local/share/libreoffice  
     wget -q http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb.tar.gz  
@@ -19,14 +21,14 @@ The <i>U.S.</i> version of the <i>English Language Help</i> package for the **Li
     cd /usr/local/share/libreoffice  
     wget -q http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_helppack_en-US.tar.gz  
     tar fxvz LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_helppack_en-US.tar.gz  
-    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.3_Linux_x86-64_deb_helppack_en-US/DEBS/*.deb  
+    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.${OFFICE_LANG_VER}_Linux_x86-64_deb_helppack_en-US/DEBS/*.deb  
 
 </ul>  
     
 This final step makes the executable available by typing **libreoffice** from the container's command line.
 <ul>
 
-    ln -s /opt/libreoffice${OFFICE_VER}.2/program/soffice /usr/bin/libreoffice  
+    ln -s /opt/libreoffice${OFFICE_REL}/program/soffice /usr/bin/libreoffice  
 
 </ul>  
 

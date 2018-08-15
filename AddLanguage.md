@@ -10,7 +10,7 @@ The first step is to determine the country abbreviation used when the **LibreOff
 <ul>
 The language package for the <i>Spanish</i> (<i>Espanol</i>) language is
 
-    LibreOffice_6.0.4_Linux_x86-64_deb_langpack_es.tar.gz  
+    LibreOffice_6.1.0_Linux_x86-64_deb_langpack_es.tar.gz  
 
 The language abbreviation in this case is <b>es</b>.  
 
@@ -67,10 +67,11 @@ Follow the steps on the <a href="https://github.com/ewsdocker/debian-libreoffice
 </li>
 
 <li>
- Set the 3 following variables from the console prompt, modifying as appropriate (<b><i>OFFICE_VER</i></b> is the version, <b><i>OFFICE_LANG</i></b> is the language abbreviation):
+ Set the 3 following variables from the console prompt, modifying as appropriate (<b><i>OFFICE_VER</i></b> is the version, <b><i>OFFICE_LANG</i></b> is the language abbreviation, <b><i>OFFICE_LANG_VER</i></b>):
  
-    OFFICE_VER=6.0.6  
+    OFFICE_VER=6.1.0  
     OFFICE_LANG="es"
+    OFFICE_LANG_VER=3
     cd /usr/local/share/libreoffice  
 
 </li>
@@ -79,7 +80,7 @@ Follow the steps on the <a href="https://github.com/ewsdocker/debian-libreoffice
 
     wget http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_langpack_${OFFICE_LANG}.tar.gz  
     tar fxvz LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_langpack_${OFFICE_LANG}.tar.gz  
-    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.2_Linux_x86-64_deb_langpack_${OFFICE_LANG}/DEBS/*.deb  
+    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.${OFFICE_LANG_VER}_Linux_x86-64_deb_langpack_${OFFICE_LANG}/DEBS/*.deb  
     
 </li>    
 <li>
@@ -87,7 +88,7 @@ Follow the steps on the <a href="https://github.com/ewsdocker/debian-libreoffice
 
     wget http://mirror.switch.ch/ftp/mirror/tdf/libreoffice/stable/${OFFICE_VER}/deb/x86_64/LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_helppack_${OFFICE_LANG}.tar.gz  
     tar fxvz LibreOffice_${OFFICE_VER}_Linux_x86-64_deb_helppack_${OFFICE_LANG}.tar.gz  
-    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.2_Linux_x86-64_deb_helppack_${OFFICE_LANG}/DEBS/*.deb  
+    dpkg -i /usr/local/share/libreoffice/LibreOffice_${OFFICE_VER}.${OFFICE_LANG_VER}_Linux_x86-64_deb_helppack_${OFFICE_LANG}/DEBS/*.deb  
     
 </li>    
  <li>After a successful installation, restart the container to put the changes into effect.  From the docker host console,

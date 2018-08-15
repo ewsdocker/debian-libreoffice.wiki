@@ -15,11 +15,17 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.3</th>
+      <th>9.5.4</th>
       <th>10-jre-9.5.4</th>
       <th>6.1.0</th>
     </tr>
     <tr><td colspan="4">&nbsp;</td></tr>
+    <tr>
+      <th><b>9.5.3</b></th>
+      <th>9.5.3</th>
+      <th>10-jre-9.5.4</th>
+      <th>6.1.0</th>
+    </tr>
     <tr>
       <th><b>9.5.2</b></th>
       <th>9.5.2</th>

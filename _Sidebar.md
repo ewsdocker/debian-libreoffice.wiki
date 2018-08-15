@@ -1,7 +1,8 @@
-[Home / Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki)  
+[Home](https://github.com/ewsdocker/debian-libreoffice/wiki)  
 ____  
+[Quick Start](https://github.com/ewsdocker/debian-libreoffice/wiki/QuickStart)  
 [LibreOffice](https://github.com/ewsdocker/debian-libreoffice/wiki/LibreOffice)  
-[Command Line Interface](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)  
+[Command-line Interface](https://github.com/ewsdocker/debian-libreoffice/wiki/CommandLineInterface)  
 [Add Language](https://github.com/ewsdocker/debian-libreoffice/wiki/AddLanguage)  
 [Persistence](https://github.com/ewsdocker/debian-libreoffice/wiki/Persistence)  
 [Bleeding-edge Testing](https://github.com/ewsdocker/debian-libreoffice/wiki/EdgeTesting)  

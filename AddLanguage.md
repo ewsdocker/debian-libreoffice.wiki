@@ -69,7 +69,7 @@ Follow the steps on the <a href="https://github.com/ewsdocker/debian-libreoffice
 <li>
  Set the 3 following variables from the console prompt, modifying as appropriate (<b><i>OFFICE_VER</i></b> is the version, <b><i>OFFICE_LANG</i></b> is the language abbreviation):
  
-    OFFICE_VER=6.0.4  
+    OFFICE_VER=6.0.6  
     OFFICE_LANG="es"
     cd /usr/local/share/libreoffice  
 

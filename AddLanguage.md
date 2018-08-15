@@ -10,7 +10,7 @@ The first step is to determine the country abbreviation used when the **LibreOff
 <ul>
 The language package for the <i>Spanish</i> (<i>Espanol</i>) language is
 
-    LibreOffice_6.0.4_Linux_x86-64_deb_langpack_es.tar.gz  
+    LibreOffice_6.0.6_Linux_x86-64_deb_langpack_es.tar.gz  
 
 The language abbreviation in this case is <b>es</b>.  
 

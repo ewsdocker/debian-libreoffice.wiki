@@ -2,11 +2,8 @@
 ____
 The following table shows the relationship between the **Docker Tag** name, **GitHub Tag** name, **debian-openjre** version, and **LibreOffice** version:  
 
-<table>
+<table border=1>
   <thead>
-    <tr>
-      <th colspan=4>&nbsp;</th>
-    </tr>
     <tr>
       <th>Docker Tag</th>
       <th>Git Tag</th>
@@ -18,6 +15,19 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
       <th><b>edge</b></th>
+      <th>9.5.3</th>
+      <th>10-jre-9.5.4</th>
+      <th>6.1.0</th>
+    </tr>
+    <tr><td colspan="4">&nbsp;</td></tr>
+    <tr>
+      <th><b>9.5.2</b></th>
+      <th>9.5.2</th>
+      <th>10-jre-9.5.4</th>
+      <th>6.0.6</th>
+    </tr>
+    <tr>
+      <th><b>9.5.1</b></th>
       <th>9.5.1</th>
       <th>9.5.3</th>
       <th>6.0.5</th>

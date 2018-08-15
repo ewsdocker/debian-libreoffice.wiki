@@ -1,7 +1,5 @@
 ## ewsdocker/debian-libreoffice:9.5.3  
-____  
-
-**LibreOffice 6.1.0 in a Debian image.**  
+**Libre Office 6.1.0 in a Debian image.**  
 
 <table>
   <tr>

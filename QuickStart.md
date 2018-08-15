@@ -312,7 +312,6 @@ ____
     </tr>
   </thead>
   <tbody>
-    <tr><td colspan="4">&nbsp;</td></tr>
     <tr>
       <th><b>edge</b></th>
       <th>9.5.4</th>

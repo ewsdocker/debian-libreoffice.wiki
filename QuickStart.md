@@ -23,16 +23,16 @@ The following scripts will download the the selected **ewsdocker/debian-libreoff
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-libreoffice:9.5.3</dt><dd>
+ <dt>ewsdocker/debian-libreoffice:9.5.6</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.3:/root \
-               --name=debian-libreoffice-9.5.3 \
-           ewsdocker/debian-libreoffice:9.5.3 lms-setup  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.6:/root \
+               --name=debian-libreoffice-9.5.6 \
+           ewsdocker/debian-libreoffice:9.5.6 lms-setup  
 
   </dd>
  </dt>
@@ -63,7 +63,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-libreoffice-9.5.3</td>
+   <td>~/.config/docker/debian-libreoffice-9.5.6</td>
   </tr>
  </tbody>
 </table>
@@ -103,17 +103,17 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-libreoffice:9.5.3</dt><dd>
+ <dt>ewsdocker/debian-libreoffice:9.5.6</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Documents:/documents \
-               -v ${HOME}/workspace-libreoffice-9.5.3:/workspace \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.3:/root \
-               --name=debian-libreoffice-9.5.3 \
-          ewsdocker/debian-libreoffice:9.5.3  
+               -v ${HOME}/workspace-libreoffice-9.5.6:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.6:/root \
+               --name=debian-libreoffice-9.5.6 \
+          ewsdocker/debian-libreoffice:9.5.6  
 
   </dd>
  </dt>
@@ -143,9 +143,9 @@ If a listed **Docker container** volume is not provided, it will default to an i
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.3:/workspace</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.6:/workspace</b>
       <br><br>
-      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.3</b> directory on the <b>Docker</b> <i>host</i>.
+      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.6</b> directory on the <b>Docker</b> <i>host</i>.
     </td>
   </tr>
   <tr><td colspan=2>&nbsp;</td></tr>
@@ -160,7 +160,7 @@ If a listed **Docker container** volume is not provided, it will default to an i
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.3:/library</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.6:/library</b>
       <br><br>
       will map the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to the <b>~/Documents</b> directory on the <b>Docker</b> <i>host</i>.
     </td>
@@ -314,14 +314,20 @@ ____
   <tbody>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.4</th>
-      <th>10-jre-9.5.4</th>
-      <th>6.1.0</th>
+      <th>9.5.7</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
     </tr>
     <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
-      <th>10-jre-9.5.4</th>
+      <th><b>9.5.6</b></th>
+      <th>9.5.6</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
+    </tr>
+    <tr>
+      <th><b>9.5.5</b></th>
+      <th>9.5.5</th>
+      <th>debian-base-gui:9.5.2</th>
       <th>6.1.0</th>
     </tr>
   </tbody>

@@ -7,7 +7,7 @@ If a need arises for a command-line interface, maybe to install an additional La
   <li>After the GUI interface is presented, return to the docker <i>host</i> console (where the container was started) and enter the following docker <i>exec</i> command (substitute the name assigned to the container in the <i>docker run</i> command for <b>office</b> below:</li>  
 <br>
 
-    docker exec -it debian-libreoffice-9.5.3 /bin/bash  
+    docker exec -it debian-libreoffice-9.5.6 /bin/bash  
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.<br><br></li>  
   <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which should have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).<br><br></li>  

@@ -1,1 +1,1 @@
-Copyright (c) 2018. EarthWalk Software. Last edited: 2018-08-14.
+Copyright (c) 2018. EarthWalk Software. Last edited: 2018-09-22.

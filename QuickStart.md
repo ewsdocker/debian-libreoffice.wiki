@@ -22,21 +22,51 @@ The following scripts will download the the selected **ewsdocker/debian-libreoff
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
-<dl>
- <dt>ewsdocker/debian-libreoffice:9.5.6</dt><dd>
-  
+____  
+
+**Execution scripts**  
+
+**ewsdocker/debian-libreoffice:9.5.7**
+
+ 
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.6:/root \
-               --name=debian-libreoffice-9.5.6 \
-           ewsdocker/debian-libreoffice:9.5.6 lms-setup  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7:/root \
+               --name=debian-libreoffice-9.5.7 \
+           ewsdocker/debian-libreoffice:9.5.7 lms-setup  
 
-  </dd>
- </dt>
-</dl>
+____  
+
+**ewsdocker/debian-libreoffice:9.5.7-gtk2**
+
+ 
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7-gtk2:/root \
+               --name=debian-libreoffice-9.5.7-gtk2 \
+           ewsdocker/debian-libreoffice:9.5.7-gtk2 lms-setup  
+
+____  
+
+**ewsdocker/debian-libreoffice:9.5.7-gtk2-firefox**
+
+ 
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7-gtk2-firefox:/root \
+               --name=debian-libreoffice-9.5.7-gtk2-firefox \
+           ewsdocker/debian-libreoffice:9.5.7-gtk2-firefox lms-setup  
+
+____  
 
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
@@ -63,7 +93,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-libreoffice-9.5.6</td>
+   <td>~/.config/docker/debian-libreoffice-9.5.7</td>
   </tr>
  </tbody>
 </table>
@@ -101,25 +131,48 @@ ____
 
 **Execution scripts**  
 
+**ewsdocker/debian-libreoffice:9.5.7**
 
-<dl>
- <dt>ewsdocker/debian-libreoffice:9.5.6</dt><dd>
-  
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Documents:/documents \
-               -v ${HOME}/workspace-libreoffice-9.5.6:/workspace \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.6:/root \
-               --name=debian-libreoffice-9.5.6 \
-          ewsdocker/debian-libreoffice:9.5.6  
-
-  </dd>
- </dt>
-</dl>
+               -v ${HOME}/workspace-libreoffice-9.5.7:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7:/root \
+               --name=debian-libreoffice-9.5.7 \
+          ewsdocker/debian-libreoffice:9.5.7  
 
 ____  
+
+**ewsdocker/debian-libreoffice:9.5.7-gtk2**
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/Documents:/documents \
+               -v ${HOME}/workspace-libreoffice-9.5.7-gtk2:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7-gtk2:/root \
+               --name=debian-libreoffice-9.5.7-gtk2 \
+          ewsdocker/debian-libreoffice:9.5.7-gtk2  
+
+____  
+
+**ewsdocker/debian-libreoffice:9.5.7-gtk2-firefox**
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/Documents:/documents \
+               -v ${HOME}/workspace-libreoffice-9.5.7-gtk2-firefox:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.5.7-gtk2-firefox:/root \
+               --name=debian-libreoffice-9.5.7-gtk2-firefox \
+          ewsdocker/debian-libreoffice:9.5.7-gtk2-firefox  
+
+____  
+
 <a name="mapping"></a>  
 
 **Mapping docker host resources to the docker container**  
@@ -143,9 +196,9 @@ If a listed **Docker container** volume is not provided, it will default to an i
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.6:/workspace</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.7:/workspace</b>
       <br><br>
-      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.6</b> directory on the <b>Docker</b> <i>host</i>.
+      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.7</b> directory on the <b>Docker</b> <i>host</i>.
     </td>
   </tr>
   <tr><td colspan=2>&nbsp;</td></tr>
@@ -160,7 +213,7 @@ If a listed **Docker container** volume is not provided, it will default to an i
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.6:/library</b>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.7:/library</b>
       <br><br>
       will map the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to the <b>~/Documents</b> directory on the <b>Docker</b> <i>host</i>.
     </td>
@@ -307,28 +360,56 @@ ____
     <tr>
       <th>Docker Tag</th>
       <th>Git Tag</th>
+      <th>Git Branch</th>
       <th>debian-openjre</th>
       <th>LibreOffice</th>
     </tr>
   </thead>
   <tbody>
+    <tr><th colspan=5>&nbsp;</th></tr>
     <tr>
       <th><b>edge</b></th>
+      <th>9.5.8</th>
+      <th>master</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
+    </tr>
+    <tr>
+      <th><b>9.5.7</b></th>
       <th>9.5.7</th>
+      <th>master</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
+    </tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
+    <tr>
+      <th><b>edge-gtk2</b></th>
+      <th>9.5.8-gtk2</th>
+      <th>gtk2</th>
       <th>10-jre-9.5.5</th>
       <th>6.1.1</th>
     </tr>
     <tr>
-      <th><b>9.5.6</b></th>
-      <th>9.5.6</th>
+      <th><b>9.5.7-gtk2</b></th>
+      <th>9.5.7-gtk2</th>
+      <th>gtk2</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
+    </tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
+    <tr>
+      <th><b>edge-gtk2-firefox</b></th>
+      <th>9.5.8-gtk2-firefox</th>
+      <th>gtk2-firefox</th>
       <th>10-jre-9.5.5</th>
       <th>6.1.1</th>
     </tr>
     <tr>
-      <th><b>9.5.5</b></th>
-      <th>9.5.5</th>
-      <th>debian-base-gui:9.5.2</th>
-      <th>6.1.0</th>
+      <th><b>9.5.7-gtk2-firefox</b></th>
+      <th>9.5.7-gtk2-firefox</th>
+      <th>gtk2-firefox</th>
+      <th>10-jre-9.5.5</th>
+      <th>6.1.1</th>
     </tr>
   </tbody>
 </table>  

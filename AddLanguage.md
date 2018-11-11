@@ -10,7 +10,7 @@ The first step is to determine the country abbreviation used when the **LibreOff
 <ul>
 The language package for the <i>Spanish</i> (<i>Espanol</i>) language is
 
-    LibreOffice_6.1.1_Linux_x86-64_deb_langpack_es.tar.gz  
+    LibreOffice_6.1.3_Linux_x86-64_deb_langpack_es.tar.gz  
 
 The language abbreviation in this case is <b>es</b>.  
 
@@ -69,7 +69,7 @@ Follow the steps on the <a href="https://github.com/ewsdocker/debian-libreoffice
 <li>
  Set the 3 following variables from the console prompt, modifying as appropriate (<b><i>OFFICE_VER</i></b> is the version, <b><i>OFFICE_LANG</i></b> is the language abbreviation, <b><i>OFFICE_LANG_VER</i></b>):
  
-    OFFICE_VER=6.1.1  
+    OFFICE_VER=6.1.3  
     OFFICE_LANG="es"
     OFFICE_LANG_VER=2
     cd /usr/local/share/libreoffice  

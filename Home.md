@@ -44,8 +44,6 @@ Obviously, these <b>Docker</b> images tend to be rather large compared to most <
 ____  
 #### Latest Versions  
 
-<ul>
-
 <table border=1>
   <thead>
     <tr>
@@ -114,7 +112,6 @@ ____
     </tr>
   </tbody>
 </table>  
-</ul>  
 
 Details of the meaning of other the docker tags, and what the image contains, are available on the [Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags) page.  
 

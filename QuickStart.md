@@ -171,74 +171,7 @@ ____
           ewsdocker/debian-libreoffice:9.5.11-gtk2-firefox  
 
 ____  
-<a name="mapping"></a>  
-
-#### Mapping docker host resources to the docker container  
-
-The following is a list of exposed volumes and the intended use.  
-
-
-Be aware that any **Docker host directory** or **Docker volume** can be mapped to an arbitrary **Docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory.  
-
-
-If a listed **Docker container** volume is not provided, it will default to an internal **Docker container** directory, and will not be persisted between <b>docker run</b> commands.  
-
-
-<ul>
-<table border=1>
-  <tr>
-    <td><b>/workspace</b></td>
-    <td>
-      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the user-defined <b>workspace</b> directory on the docker <i>host</i>.
-    </td>
-  </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.11:/workspace</b>
-      <br><br>
-      will map the <b>/workspace</b> directory on the <b>Docker</b> <i>container</i> to the user's <b>~/workspace-libreoffice-9.5.11</b> directory on the <b>Docker</b> <i>host</i>.
-    </td>
-  </tr>
-  <tr><td colspan=2>&nbsp;</td></tr>
-  <tr>
-    <td ><b>/documents</b></td>
-    <td>
-      A user-defined directory that maps the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to a directory on the <b>Docker</b> <i>host<i>.
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td colspan=2>
-      For example,
-      <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace-libreoffice-9.5.11:/library</b>
-      <br><br>
-      will map the <b>/documents</b> directory on the <b>Docker</b> <i>container</i> to the <b>~/Documents</b> directory on the <b>Docker</b> <i>host</i>.
-    </td>
-  </tr>
-</table>  
-</ul>  
-
-____  
-#### LibreOffice Application Icons  
-The <b>LibreOffice</b> application icons are copied from the installation location on the container to the location designated as the <b>/root</b> (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/docker/libreoffice/icons_ folder:
-<ul>
-
-    libreoffice6.0-base.svg
-    libreoffice6.0-calc.svg
-    libreoffice6.0-draw.svg
-    libreoffice6.0-impress.svg
-    libreoffice6.0-main.svg
-    libreoffice6.0-math.svg
-    libreoffice6.0-startcenter.svg
-    libreoffice6.0-writer.svg
-
-</ul>  
-
-____  
-#### Mapping docker host resources to the docker container  
+#### <a name="mapping"></a>Mapping docker host resources to the docker container  
 
 The following is a list of exposed volumes and the intended use:  
 
@@ -286,6 +219,22 @@ The following is a list of exposed volumes and the intended use:
   </dd>
 
 </dl>  
+
+____  
+#### LibreOffice Application Icons  
+The <b>LibreOffice</b> application icons are copied from the installation location on the container to the location designated as the <b>/root</b> (configuration) volume, in a folder named _icons_.  If the configuration shown above is used, this will locate the icons in the _~/.config/docker/libreoffice/icons_ folder:
+<ul>
+
+    libreoffice6.0-base.svg
+    libreoffice6.0-calc.svg
+    libreoffice6.0-draw.svg
+    libreoffice6.0-impress.svg
+    libreoffice6.0-main.svg
+    libreoffice6.0-math.svg
+    libreoffice6.0-startcenter.svg
+    libreoffice6.0-writer.svg
+
+</ul>  
 
 ____  
 #### LibreOffice State Persistence  

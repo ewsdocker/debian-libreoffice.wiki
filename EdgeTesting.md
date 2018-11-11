@@ -32,7 +32,6 @@ To create and run the container, run **LibreOffice 9.5.12** from the _Office_ ca
 
 </ul>  
 
-
 ____  
 
 [Persistence&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-libreoffice/wiki/Persistence)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-libreoffice/wiki/DockerTags)    

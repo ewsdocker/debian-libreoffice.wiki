@@ -1,4 +1,4 @@
-<h2><u>Persisting Container Modifications</u></h2>  
+### Persisting Container Modifications  
 
 The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
 
@@ -9,9 +9,9 @@ Performing a **docker commit** command on the running container will save the co
 
 A simple command might look like
 
-    docker commit debian-libreoffice libreoffice-special:1.0
+    docker commit debian-libreoffice-latest custom-libreoffice:1.0
 
-The above command will create a new image named <b>libreoffice-special:1.0</b> in the local repository.  
+The above command will create a new image named <b>custom-libreoffice:1.0</b> in the local repository.  
 
 
 </ul>  

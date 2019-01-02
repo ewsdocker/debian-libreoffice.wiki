@@ -21,7 +21,7 @@ ____
            ewsdocker/debian-libreoffice lms-setup  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11**
+**ewsdocker/debian-libreoffice:9.6.0**
 
  
     docker run --rm \
@@ -29,12 +29,12 @@ ____
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11:/root \
-               --name=debian-libreoffice-9.5.11 \
-           ewsdocker/debian-libreoffice:9.5.11 lms-setup  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0:/root \
+               --name=debian-libreoffice-9.6.0 \
+           ewsdocker/debian-libreoffice:9.6.0 lms-setup  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11-gtk2**
+**ewsdocker/debian-libreoffice:9.6.0-gtk2**
 
  
     docker run --rm \
@@ -42,12 +42,12 @@ ____
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11-gtk2:/root \
-               --name=debian-libreoffice-9.5.11-gtk2 \
-           ewsdocker/debian-libreoffice:9.5.11-gtk2 lms-setup  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0-gtk2:/root \
+               --name=debian-libreoffice-9.6.0-gtk2 \
+           ewsdocker/debian-libreoffice:9.6.0-gtk2 lms-setup  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11-gtk2-firefox**
+**ewsdocker/debian-libreoffice:9.6.0-gtk2-firefox**
 
  
     docker run --rm \
@@ -55,54 +55,54 @@ ____
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11-gtk2-firefox:/root \
-               --name=debian-libreoffice-9.5.11-gtk2-firefox \
-           ewsdocker/debian-libreoffice:9.5.11-gtk2-firefox lms-setup  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0-gtk2-firefox:/root \
+               --name=debian-libreoffice-9.6.0-gtk2-firefox \
+           ewsdocker/debian-libreoffice:9.6.0-gtk2-firefox lms-setup  
 
 ____  
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
 <ul>
-<table border=1>
+<table border=0>
  <thead>
   <tr>
-   <th>Container Volume</th>
-   <th>Docker Host Directory</th>
+   <th>&nbsp;Container Volume&nbsp;</th>
+   <th>&nbsp;Docker Host Directory&nbsp;</th>
   </tr>
  </thead>
  <tbody>
   <tr>
-   <td>/userbin</td>
-   <td>~/bin</td>
+   <td>&nbsp;/userbin</td>
+   <td>&nbsp;~/bin</td>
   </tr>
   <tr>
-   <td>/usrlocal</td>
-   <td>~/.local</td>
+   <td>&nbsp;/usrlocal</td>
+   <td>&nbsp;~/.local</td>
   </tr>
   <tr>
-   <td>/conf</td>
-   <td>~/.config/docker</td>
+   <td>&nbsp;/conf</td>
+   <td>&nbsp;~/.config/docker</td>
   </tr>
   <tr>
-   <td>/root</td>
-   <td>~/.config/docker/debian-libreoffice-9.5.11</td>
+   <td>&nbsp;/root</td>
+   <td>&nbsp;~/.config/docker/debian-libreoffice-9.6.0&nbsp;</td>
   </tr>
  </tbody>
 </table>
 </ul>
 The following table shows the setting of container value(s):  
 <ul>
-<table border=1>
+<table border=0>
  <thead>
   <tr>
-   <th>Container Variable</th>
-   <th>Suggested value</th>
+   <th>&nbsp;Container Variable&nbsp;</th>
+   <th>&nbsp;Suggested value&nbsp;</th>
   </tr>
  </thead>
  <tbody>
   <tr>
-   <td>LMS_BASE</td>
-   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+   <td>&nbsp;LMS_BASE</td>
+   <td>&nbsp;set to same value as /usrlocal&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;</td>
   </tr>
  </tbody>
 </table>
@@ -122,6 +122,7 @@ ____
 **ewsdocker/debian-libreoffice:latest**
 
     docker run -e DISPLAY=unix${DISPLAY} \
+               --device /dev/snd \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
@@ -133,42 +134,45 @@ ____
            ewsdocker/debian-libreoffice  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11**
+**ewsdocker/debian-libreoffice:9.6.0**
 
     docker run -v /etc/localtime:/etc/localtime:ro \
+               --device /dev/snd \
                -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v ${HOME}/Documents:/documents \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11:/root \
-               --name=debian-libreoffice-9.5.11 \
-           ewsdocker/debian-libreoffice:9.5.11  
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0:/root \
+               --name=debian-libreoffice-9.6.0 \
+           ewsdocker/debian-libreoffice:9.6.0  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11-gtk2**
+**ewsdocker/debian-libreoffice:9.6.0-gtk2**
 
     docker run -e DISPLAY=unix${DISPLAY} \
+               --device /dev/snd \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Documents:/documents \
-               -v ${HOME}/workspace-libreoffice-9.5.11-gtk2:/workspace \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11-gtk2:/root \
-               --name=debian-libreoffice-9.5.11-gtk2 \
-          ewsdocker/debian-libreoffice:9.5.11-gtk2  
+               -v ${HOME}/workspace-libreoffice-9.6.0-gtk2:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0-gtk2:/root \
+               --name=debian-libreoffice-9.6.0-gtk2 \
+          ewsdocker/debian-libreoffice:9.6.0-gtk2  
 
 ____  
-**ewsdocker/debian-libreoffice:9.5.11-gtk2-firefox**
+**ewsdocker/debian-libreoffice:9.6.0-gtk2-firefox**
 
     docker run -e DISPLAY=unix${DISPLAY} \
+               --device /dev/snd \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Documents:/documents \
-               -v ${HOME}/workspace-libreoffice-9.5.11-gtk2-firefox:/workspace \
-               -v ${HOME}/.config/docker/debian-libreoffice-9.5.11-gtk2-firefox:/root \
-               --name=debian-libreoffice-9.5.11-gtk2-firefox \
-          ewsdocker/debian-libreoffice:9.5.11-gtk2-firefox  
+               -v ${HOME}/workspace-libreoffice-9.6.0-gtk2-firefox:/workspace \
+               -v ${HOME}/.config/docker/debian-libreoffice-9.6.0-gtk2-firefox:/root \
+               --name=debian-libreoffice-9.6.0-gtk2-firefox \
+          ewsdocker/debian-libreoffice:9.6.0-gtk2-firefox  
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  
@@ -264,6 +268,7 @@ The <b>ewsdocker/debian-libreoffice</b> image is built on the [ewsdocker/debian-
 <ul>
 
     docker run -e DISPLAY=unix${DISPLAY} \
+               --device /dev/snd \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
 
